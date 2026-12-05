@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { Upload, ScanSearch, Wrench, Play, Download, ShieldCheck, Bug, Code2, CheckCircle2, AlertTriangle } from "lucide-react";
-
-const API = "http://127.0.0.1:8000";
+const API = import.meta.env.VITE_API_URL || "http://127.0.0.1:8000";
 const sample = `def calculate_average(numbers):
     total = 0
     for i in range(len(numbers) + 1):
